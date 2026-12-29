@@ -33,11 +33,10 @@ public class CicdDemoApplication {
             </head>
             <body>
                 <div class="card">
-                    <div class="badge">LIVE &bull; v3</div>
-                    <h1>Java Spring Boot CI/CD Pipeline</h1>
-                    <p>Automatically built by <b>Jenkins</b> &amp; deployed via <b>Docker</b> on AWS EC2.</p>
-                    <p>Commit SHA: <code>""" + version + """
-                    </code></p>
+                    <div class="badge">LIVE &bull; v1</div>
+                    <h1>Java Application CI/CD Pipeline</h1>
+                    <p>Hello, Everyone!</p>
+                    <p>Welcome to my Java Application!</p>
                     <p style="font-size: 0.85em; color: #94a3b8;">Health endpoint: <a href="/health" style="color:#38bdf8;">/health</a></p>
                 </div>
             </body>
