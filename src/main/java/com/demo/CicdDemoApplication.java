@@ -33,7 +33,7 @@ public class CicdDemoApplication {
             </head>
             <body>
                 <div class="card">
-                    <div class="badge">LIVE &bull; v2</div>
+                    <div class="badge">LIVE &bull; v1</div>
                     <h1>Java Application CI/CD Pipeline</h1>
                     <p>Hello, Everyone!</p>
                     <p>Welcome to my Java Application!</p>
